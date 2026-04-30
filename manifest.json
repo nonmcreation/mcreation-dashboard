@@ -1,0 +1,81 @@
+{
+  "name": "M Creation Dashboard",
+  "version": "0.1.0",
+  "description": "Modular framework for M Creation dashboard. Each menu is a self-contained module.",
+  "convention": {
+    "structure": "modules/{menu}/manifest.json -> features/{NN-name}/manifest.json -> functions/{NN-name}.js",
+    "numbering": "Use 2-digit prefix (01, 02, ...) for ordering. Names in kebab-case.",
+    "context_limit": "Each file should stay under 200 lines. Split if larger."
+  },
+  "menus": [
+    {
+      "id": "overview",
+      "label": "Overview",
+      "order": 1,
+      "section": "main",
+      "manifest": "modules/overview/manifest.json",
+      "status": "active"
+    },
+    {
+      "id": "insights",
+      "label": "Insights",
+      "order": 2,
+      "section": "main",
+      "manifest": "modules/insights/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "templates",
+      "label": "Templates",
+      "order": 3,
+      "section": "main",
+      "manifest": "modules/templates/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "order": 4,
+      "section": "main",
+      "manifest": "modules/reports/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "dimensions",
+      "label": "Dimensions",
+      "order": 5,
+      "section": "organize",
+      "manifest": "modules/dimensions/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "metrics",
+      "label": "Metrics",
+      "order": 6,
+      "section": "organize",
+      "manifest": "modules/metrics/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "sources",
+      "label": "Sources",
+      "order": 7,
+      "section": "data",
+      "manifest": "modules/sources/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "destinations",
+      "label": "Destinations",
+      "order": 8,
+      "section": "data",
+      "manifest": "modules/destinations/manifest.json",
+      "status": "planned"
+    }
+  ],
+  "shared": {
+    "topbar": "modules/_shared/topbar.json",
+    "sidebar": "modules/_shared/sidebar.json",
+    "account_summary": "modules/_shared/account-summary.json"
+  }
+}

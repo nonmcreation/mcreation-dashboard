@@ -1,0 +1,51 @@
+{
+  "id": "02-create",
+  "label": "Create Report",
+  "parent": "reports",
+  "summary": "Workflow for creating a new report.",
+  "user_flow": [
+    "Click + Create button",
+    "Choose template or blank",
+    "Add data sources",
+    "Add widgets",
+    "Save as draft or publish"
+  ],
+  "functions": [
+    {
+      "id": "01-openCreateModal",
+      "label": "Open create modal",
+      "file": "functions/01-openCreateModal.js",
+      "status": "planned"
+    },
+    {
+      "id": "02-selectTemplate",
+      "label": "Select template",
+      "file": "functions/02-selectTemplate.js",
+      "status": "planned"
+    },
+    {
+      "id": "03-addDataSource",
+      "label": "Add data source",
+      "file": "functions/03-addDataSource.js",
+      "status": "planned"
+    },
+    {
+      "id": "04-addWidget",
+      "label": "Add widget",
+      "file": "functions/04-addWidget.js",
+      "status": "planned"
+    },
+    {
+      "id": "05-saveAsDraft",
+      "label": "Save as draft",
+      "file": "functions/05-saveAsDraft.js",
+      "status": "planned"
+    },
+    {
+      "id": "06-publishReport",
+      "label": "Publish report",
+      "file": "functions/06-publishReport.js",
+      "status": "planned"
+    }
+  ]
+}

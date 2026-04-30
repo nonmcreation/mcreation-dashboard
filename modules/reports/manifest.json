@@ -1,0 +1,36 @@
+{
+  "id": "reports",
+  "label": "Reports",
+  "summary": "Manage all client reports — create, edit, share, archive.",
+  "owner": "tbd",
+  "features": [
+    {
+      "id": "01-list",
+      "label": "List Reports",
+      "summary": "Display all reports with filter, search, sort.",
+      "manifest": "features/01-list/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "02-create",
+      "label": "Create Report",
+      "summary": "Create a new report from template or from scratch.",
+      "manifest": "features/02-create/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "03-edit",
+      "label": "Edit Report",
+      "summary": "Edit existing report content, layout, data sources.",
+      "manifest": "features/03-edit/manifest.json",
+      "status": "planned"
+    },
+    {
+      "id": "04-share",
+      "label": "Share Report",
+      "summary": "Share via link, email, or PDF export.",
+      "manifest": "features/04-share/manifest.json",
+      "status": "planned"
+    }
+  ]
+}
